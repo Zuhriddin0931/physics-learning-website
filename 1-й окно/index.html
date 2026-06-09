@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Физика</title>
+   <link rel="icon" href="" type="image">
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@48,400,0,0"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    
+    <header>
+      <nav class="navbar">
+        <span class="hamburger-btn material-symbols-rounded">menu</span>
+        <a href="#" class="logo">
+          <h2>Физика</h2>
+        </a>
+        <ul class="links">
+          <span class="close-btn material-symbols-rounded">close</span>
+          <li><a href="../skay/online.html">Библиотека    </a></li>
+          <li><a href="#">Лекция</a></li>
+          <li><a href="#">Практика</a></li>
+          <li><a href="#">Мои курсы</a></li>
+        </ul>
+        <button class="login-btn">Зарегистрироваться</button>
+      </nav>
+    </header>
+
+    <div class="intro">
+      <div class="container">
+          <div class="intro__inner">
+             <h1 class="intro__title">Вместе изучаем физику</h1>
+          </div>
+       </div>
+  </div>
+
+    <div class="blur-bg-overlay"></div>
+    <div class="form-popup">
+      <span class="close-btn material-symbols-rounded">close</span>
+      <div class="containerr">
+      <form autocomplete="off">
+        <h4>Зарегистрироваться</h4>
+        <div class="input-section">
+          <label>Имя <span class="required-color">*</span></label>
+          <input
+            type="text"
+            placeholder="Введите имя"
+            id="first-name-input"
+            required
+          />
+          <span id="first-name-error" class="hide required-color error-message"
+            >Неверный Ввод</span
+          >
+          <span id="empty-first-name" class="hide required-color error-message"
+            >Имя не может быть пустым</span
+          >
+        </div>
+        <div class="input-section">
+          <label>логин<span class="required-color">*</span></label>
+          <input
+            type="text "
+            placeholder="Логин"
+            id="last-name-input"
+            required
+          />
+          <span id="last-name-error" class="hide required-color error-message"
+            >Неверный Ввод</span
+          >
+          <span id="empty-last-name" class="hide required-color error-message">
+            логин не может быть пустым
+          </span>
+        </div>
+        <div class="input-section">
+          <label>Email <span class="required-color">*</span></label>
+          <input
+            type="email"
+            placeholder="Введите адрес электронной почты"
+            id="email"
+            required
+          />
+          <span id="email-error" class="hide required-color error-message"
+            >Неверный адрес электронной почты</span
+          >
+          <span id="empty-email" class="hide required-color error-message"
+            >Адрес электронной почты не может быть пустым</span
+          >
+        </div>
+
+        <div class="input-section">
+          <label>Телефон <span class="required-color">*</span></label>
+          <input
+            type="text"
+            placeholder="Введите номер телефона"
+            id="phone"
+            required
+          />
+          <span id="phone-error" class="hide required-color error-message"
+            >Номер телефона должен состоять из 12 цифр.</span
+          >
+          <span id="empty-phone" class="hide required-color error-message">
+            Телефон не может быть пустым
+          </span>
+        </div>
+
+        <div class="input-section">
+          <label>Пароль <span class="required-color">*</span></label>
+          <input
+            type="password"
+            placeholder="Введите пароль"
+            id="password"
+            required
+          />
+          <span id="password-error" class="hide required-color error-message">
+            Пароли должны состоять из букв, специальных символов и цифр
+          </span>
+          <span id="empty-password" class="hide required-color error-message">
+            Пароль не может быть пустым
+          </span>
+        </div>
+
+        <div class="input-section">
+          <label
+            >Подтвердите пароль <span class="required-color">*</span></label
+          >
+          <input
+            type="password"
+            id="verify-password"
+            placeholder="Подтвердите пароль"
+            required
+          />
+          <span
+            id="verify-password-error"
+            class="hide required-color error-message"
+            >Должен быть таким же, как предыдущий пароль</span
+          >
+          <span
+            id="empty-verify-password"
+            class="hide required-color error-message"
+            >Пароль не может быть пустым</span
+          >
+          <div class="input-section">
+            <a href="../avtoriz/index3.html"><b> Авторизоваться</b></a>
+          </div>
+        </div>
+        <buttonn  id="submit-button">Зарегистрироваться</buttonn>
+      </form>
+      </div>
+
+      
+  
+
+      
+  </body>
+</html>
